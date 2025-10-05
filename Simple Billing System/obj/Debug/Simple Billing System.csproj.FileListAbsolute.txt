@@ -1,2 +1,10 @@
 C:\Users\mihir\AppData\Local\Temporary Projects\Simple Billing System\bin\Debug\Simple Billing System.exe.config
 C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\bin\Debug\Simple Billing System.exe.config
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\bin\Debug\Simple Billing System.exe
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\bin\Debug\Simple Billing System.pdb
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple Billing System.csprojResolveAssemblyReference.cache
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple_Billing_System.Properties.Resources.resources
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple Billing System.csproj.GenerateResource.Cache
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple Billing System.exe
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple Billing System.pdb
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple_Billing_System.addBtn.resources
