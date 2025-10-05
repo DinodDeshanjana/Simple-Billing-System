@@ -38,7 +38,7 @@ namespace Simple_Billing_System
         {
             SqlCommand cmd = new SqlCommand();
             cmd.CommandType = CommandType.Text;
-            cmd.CommandText = "SELECT CustomerId, FirstName, LastName, StreetAddress, City, Phone FROM dbo.Customers ORDER BY CustomerId"; 
+            cmd.CommandText = "SELECT * FROM dbo.Customers ORDER BY CustomerId"; 
              cmd.Connection = con;
             cmd.ExecuteNonQuery();
             DataTable dt = new DataTable();
@@ -84,5 +84,65 @@ namespace Simple_Billing_System
             PopulateData();
             ClearDetails();
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            if (customersDataGridView.CurrentRow == null) return;
+            customerIDTextbox.Text = customersDataGridView.CurrentRow.Cells["CustomerId"].Value.ToString();
+            firstNameTextbox.Text = customersDataGridView.CurrentRow.Cells["FirstName"].Value.ToString();
+            lastNameTextbox.Text = customersDataGridView.CurrentRow.Cells["LastName"].Value.ToString();
+            streetAddressTextbox.Text = customersDataGridView.CurrentRow.Cells["StreetAddress"].Value.ToString();
+            cityTextbox.Text = customersDataGridView.CurrentRow.Cells["City"].Value.ToString();
+            textBox6.Text = customersDataGridView.CurrentRow.Cells["Phone"].Value.ToString();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            // Update edited record by ID 
+            if (string.IsNullOrWhiteSpace(customerIDTextbox.Text))
+            { MessageBox.Show("Select a record (Edit) first."); return; }
+
+            SqlCommand cmdUpdate = new SqlCommand();
+            cmdUpdate.CommandType = CommandType.Text;
+            cmdUpdate.CommandText =
+                "UPDATE dbo.Customers SET FirstName=@fn, LastName=@ln, StreetAddress=@sa, City = @city, Phone = @ph " + 
+                "WHERE CustomerId=@id";
+            cmdUpdate.Parameters.AddWithValue("@fn", firstNameTextbox.Text.Trim());
+            cmdUpdate.Parameters.AddWithValue("@ln", lastNameTextbox.Text.Trim());
+            cmdUpdate.Parameters.AddWithValue("@sa", (object)streetAddressTextbox.Text ??
+DBNull.Value);
+            cmdUpdate.Parameters.AddWithValue("@city", (object)cityTextbox.Text ??
+DBNull.Value);
+            cmdUpdate.Parameters.AddWithValue("@ph", (object)textBox6.Text ??
+         DBNull.Value);
+            cmdUpdate.Parameters.AddWithValue("@id", int.Parse(customerIDTextbox.Text));
+            cmdUpdate.Connection = con;
+            cmdUpdate.ExecuteNonQuery();
+            PopulateData();
+            ClearDetails();
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            if (customersDataGridView.SelectedCells.Count == 0) return;
+            int id =int.Parse(customersDataGridView.SelectedCells[0].OwningRow.Cells["CustomerId"].Value.ToString());
+
+            SqlCommand cmdDelete = new SqlCommand();
+            cmdDelete.CommandType = CommandType.Text;
+            cmdDelete.CommandText = "DELETE FROM dbo.Customers WHERE CustomerId=@id";
+            cmdDelete.Parameters.AddWithValue("@id", id);
+            cmdDelete.Connection = con;
+            cmdDelete.ExecuteNonQuery();
+
+            PopulateData();
+            ClearDetails();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            PopulateData();
+        }
+
     }
+
 }
