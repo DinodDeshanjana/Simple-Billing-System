@@ -8,3 +8,5 @@ C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing Sys
 C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple Billing System.exe
 C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple Billing System.pdb
 C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple_Billing_System.addBtn.resources
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple_Billing_System.Form2.resources
+C:\Users\mihir\OneDrive\Documents\Visual Studio 2015\Projects\Simple Billing System\Simple Billing System\obj\Debug\Simple_Billing_System.Form3.resources

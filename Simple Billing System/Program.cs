@@ -16,7 +16,7 @@ namespace Simple_Billing_System
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new addBtn());
+            Application.Run(new Form3());
         }
     }
 }
